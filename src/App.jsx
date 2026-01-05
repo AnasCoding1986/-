@@ -141,7 +141,8 @@ export default function App() {
 
         <div className="p-4 bg-slate-800 text-xs text-slate-400 border-t border-slate-700 text-center">
           <p>Government Servants (Discipline & Appeal) Rules, 2018</p>
-          <p className="mt-1 opacity-50">Last Updated: Jan 2026</p>
+          <p className="mt-2 text-slate-500">Designed & Developed by</p>
+          <p className="font-medium text-slate-300">Azizul Rabby Chowdhury (Anas)</p>
         </div>
       </aside>
 
